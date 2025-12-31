@@ -1,0 +1,71 @@
+{
+    "head_wallpapers": {
+	    "type": "header",
+		"description": "Wallpapers"
+	},
+	"wallpaper-empty": {
+		"type": "filechooser",
+		"description": "Wallpaper A — when no windows are visible (desktop is clear)",
+		"default": ""
+	},
+	"wallpaper-busy": {
+		"type": "filechooser",
+		"description": "Wallpaper B — when at least one window is visible (working mode)",
+		"default": ""
+	},
+	"only-current-workspace": {
+		"type": "checkbox",
+		"description": "Only consider windows on the current workspace",
+		"default": true
+	},
+	"count-only-normal": {
+		"type": "checkbox",
+		"description": "Count only NORMAL/DIALOG windows (ignore desktop/docks/utility windows)",
+		"default": true
+	},
+	"poll-interval-ms": {
+		"type": "spinbutton",
+		"description": "Polling interval — how often the extension checks window visibility",
+		"default": 200,
+		"min": 50,
+		"max": 2000,
+		"step": 50,
+		"units": "ms"
+	},
+	"switch-delay-ms": {
+		"type": "spinbutton",
+		"description": "Switch delay — wait this long before changing wallpaper to avoid flicker",
+		"default": 150,
+		"min": 0,
+		"max": 1000,
+		"step": 50,
+		"units": "ms"
+	},
+	"picture-aspect-empty": {
+		"type": "combobox",
+		"description": "Wallpaper A aspect (how Wallpaper A is rendered)",
+		"default": "zoom",
+		"options": {
+			"Mosaic": "wallpaper",
+			"Centered": "centered",
+			"Scaled": "scaled",
+			"Stretched": "stretched",
+			"Zoom": "zoom",
+			"Spanned": "spanned"
+		}
+	},
+	"picture-aspect-busy": {
+		"type": "combobox",
+		"description": "Wallpaper B aspect (how Wallpaper B is rendered)",
+		"default": "zoom",
+		"options": {
+			"Mosaic": "wallpaper",
+			"Centered": "centered",
+			"Scaled": "scaled",
+			"Stretched": "stretched",
+			"Zoom": "zoom",
+			"Spanned": "spanned"
+		}
+	}
+}
+

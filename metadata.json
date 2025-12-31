@@ -1,0 +1,9 @@
+{
+	"uuid": "dynamic-wallpaper@local",
+		"name": "Dynamic Wallpaper",
+		"description": "Switch wallpaper depending on whether there are visible windows",
+		"version": 1,
+		"cinnamon-version": ["6.2"],
+		"url": "https://github.com/gabriellaraujocoding/cinnamon-dynamic-wallpaper"
+}
+
