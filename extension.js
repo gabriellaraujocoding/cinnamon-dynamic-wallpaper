@@ -14,7 +14,7 @@
 // You should have received a copy of the GNU General Public License
 // along with this program; if not, see <https://www.gnu.org/licenses/>.
 //
-// This file is part of the Dynamic Wallpaper extension for Cinnamon.
+// This file is part of the Window-Aware Wallpaper extension for Cinnamon.
 
 var Gio = imports.gi.Gio;
 var Meta = imports.gi.Meta;

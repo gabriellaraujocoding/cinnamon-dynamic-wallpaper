@@ -1,4 +1,4 @@
-# cinnamon-dynamic-wallpaper
+# cinnamon-window-aware-wallpaper
 
 A small **Cinnamon (Linux Mint)** extension that automatically switches your desktop background between **two wallpapers**:
 
@@ -46,8 +46,14 @@ The switch delay can be used to prevent rapid toggling during animations (minimi
 Choose **one** of the options below:
 
 ### Option 1: Git clone (recommended)
+HTTPS:
 ```bash
-git clone https://github.com/gabriellaraujocoding/cinnamon-dynamic-wallpaper.git
+git clone --depth 1 https://github.com/gabriellaraujocoding/cinnamon-window-aware-wallpaper.git
+```
+
+SSH (only if you have GitHub SSH keys configured):
+```bash
+git clone --depth 1 git@github.com:gabriellaraujocoding/cinnamon-window-aware-wallpaper.git
 ```
 
 ### Option 2: Download ZIP (no Git required)
@@ -61,12 +67,16 @@ git clone https://github.com/gabriellaraujocoding/cinnamon-dynamic-wallpaper.git
 3. Download **Source code (zip)**
 
 ## Install
-Copy the folder to Cinnamon’s local extensions directory.
+Copy the extension files to Cinnamon’s local extensions directory.
 
 ```bash
-UUID="dynamic-wallpaper@local"
-mkdir -p ~/.local/share/cinnamon/extensions/
-cp -r "$UUID" ~/.local/share/cinnamon/extensions/
+UUID="window-aware-wallpaper@local"
+DEST="$HOME/.local/share/cinnamon/extensions/$UUID"
+
+rm -rf "$DEST"
+mkdir -p "$DEST"
+
+cp -a extension.js metadata.json settings-schema.json media "$DEST/"
 ```
 
 Restart Cinnamon and enable it in **System Settings → Extensions**.
